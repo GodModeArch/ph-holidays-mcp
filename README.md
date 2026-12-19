@@ -241,7 +241,7 @@ Eid dates are confirmed separately each year. When NCMF announces the confirmed 
 
 ## Built by
 
-**Aaron Zara** - Fractional CTO at [Godmode Digital](https://godmode.ph)
+**Aaron Zara** - Principal at [Godmode Digital](https://godmode.ph)
 
 For enterprise SLAs, custom integrations, or other PH data sources:
 -> [godmode.ph](https://godmode.ph)
